@@ -1,8 +1,8 @@
 {
   "name": "📺  - 全能影视直播仓库",
   "description": "多仓配置（点播为主，直播请直接添加 m3u 直播源），自动测试筛选，每6小时更新",
-  "version": "2026-12-18",
-  "update_time": "2026-12-18 17:29:40",
+  "version": "2026-12-19",
+  "update_time": "2026-12-19 04:24:37",
   "urls": [
     {
       "name": "🏬 小盒子多仓",
@@ -13,36 +13,36 @@
       "url": "http://xmbjm.fh4u.org/dc.txt"
     },
     {
-      "name": "🎬 苹果CMS",
-      "url": "https://pastebin.com/raw/gtbKvnE1"
-    },
-    {
-      "name": "🎬 刘备",
-      "url": "https://raw.liucn.cc/box/m.json"
-    },
-    {
-      "name": "🎬 CandyMuj",
-      "url": "https://tv.520993.xyz/candymuj.json"
-    },
-    {
-      "name": "🎬 CandyMuj(无福利)",
-      "url": "https://tv.520993.xyz/candymuj1.json"
-    },
-    {
       "name": "🎬 小盒子4K",
       "url": "http://xhztv.top/4k.json"
+    },
+    {
+      "name": "🎬 tvyuan全量版",
+      "url": "https://tv.cc0cd.cc.cd"
     },
     {
       "name": "🎬 HG接口",
       "url": "https://api.hgyx.vip/hgyx.json"
     },
     {
+      "name": "🎬 CandyMuj",
+      "url": "https://tv.520993.xyz/candymuj.json"
+    },
+    {
       "name": "🎬 小盒子",
       "url": "http://xhztv.top/xhz"
     },
     {
-      "name": "🎬 tvyuan全量版",
-      "url": "https://tv.cc0cd.cc.cd"
+      "name": "🎬 刘备",
+      "url": "https://raw.liucn.cc/box/m.json"
+    },
+    {
+      "name": "🎬 CandyMuj(无福利)",
+      "url": "https://tv.520993.xyz/candymuj1.json"
+    },
+    {
+      "name": "🎬 王小二(新)",
+      "url": "https://9280.kstore.vip/newwex.json"
     },
     {
       "name": "🎬 肥猫",
@@ -57,16 +57,16 @@
       "url": "https://17264.kstore.space/哈基米.png"
     },
     {
-      "name": "🎬 王小二(新)",
-      "url": "https://9280.kstore.vip/newwex.json"
-    },
-    {
-      "name": "🎬 动漫城",
-      "url": "https://www.yingm.cc/dm/dm.json"
+      "name": "🎬 苹果CMS",
+      "url": "https://pastebin.com/raw/gtbKvnE1"
     },
     {
       "name": "🎬 饭太硬",
       "url": "http://www.饭太硬.net/tv"
+    },
+    {
+      "name": "🎬 动漫城",
+      "url": "https://www.yingm.cc/dm/dm.json"
     },
     {
       "name": "🎬 挺好分享",
@@ -75,6 +75,10 @@
     {
       "name": "🎬 L佬线路",
       "url": "https://android.lushunming.qzz.io/json/index.json"
+    },
+    {
+      "name": "🎬 真心",
+      "url": "https://www.252035.xyz/z/FongMi.json"
     },
     {
       "name": "🎬 分享",
