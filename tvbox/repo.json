@@ -2,7 +2,7 @@
   "name": "📺  - 全能影视直播仓库",
   "description": "多仓配置（点播为主，直播请直接添加 m3u 直播源），自动测试筛选，每6小时更新",
   "version": "2026-12-25",
-  "update_time": "2026-12-25 05:03:22",
+  "update_time": "2026-12-25 18:28:36",
   "urls": [
     {
       "name": "🏬 小盒子多仓",
@@ -13,72 +13,72 @@
       "url": "http://xmbjm.fh4u.org/dc.txt"
     },
     {
-      "name": "🎬 小盒子4K",
-      "url": "http://xhztv.top/4k.json"
-    },
-    {
-      "name": "🎬 小盒子",
-      "url": "http://xhztv.top/xhz"
-    },
-    {
-      "name": "🎬 刘备",
-      "url": "https://raw.liucn.cc/box/m.json"
-    },
-    {
-      "name": "🎬 肥猫",
-      "url": "http://肥猫.net"
-    },
-    {
-      "name": "🎬 HG接口",
-      "url": "https://api.hgyx.vip/hgyx.json"
-    },
-    {
-      "name": "🎬 CandyMuj(无福利)",
-      "url": "https://tv.520993.xyz/candymuj1.json"
-    },
-    {
-      "name": "🎬 王小二(新)",
-      "url": "https://9280.kstore.vip/newwex.json"
+      "name": "🎬 苹果CMS",
+      "url": "https://pastebin.com/raw/gtbKvnE1"
     },
     {
       "name": "🎬 CandyMuj",
       "url": "https://tv.520993.xyz/candymuj.json"
     },
     {
-      "name": "🎬 真心",
-      "url": "https://www.252035.xyz/z/FongMi.json"
+      "name": "🎬 小盒子4K",
+      "url": "http://xhztv.top/4k.json"
     },
     {
-      "name": "🎬 欧歌",
-      "url": "https://xn--anna-wn6lw489o.v.nxog.top/m/"
+      "name": "🎬 刘备",
+      "url": "https://raw.liucn.cc/box/m.json"
+    },
+    {
+      "name": "🎬 CandyMuj(无福利)",
+      "url": "https://tv.520993.xyz/candymuj1.json"
+    },
+    {
+      "name": "🎬 HG接口",
+      "url": "https://api.hgyx.vip/hgyx.json"
+    },
+    {
+      "name": "🎬 小盒子",
+      "url": "http://xhztv.top/xhz"
+    },
+    {
+      "name": "🎬 肥猫",
+      "url": "http://肥猫.net"
     },
     {
       "name": "🎬 饭太硬",
       "url": "http://www.饭太硬.net/tv"
     },
     {
-      "name": "🎬 苹果CMS",
-      "url": "https://pastebin.com/raw/gtbKvnE1"
-    },
-    {
-      "name": "🎬 哈基米",
-      "url": "https://17264.kstore.space/哈基米.png"
+      "name": "🎬 王小二(新)",
+      "url": "https://9280.kstore.vip/newwex.json"
     },
     {
       "name": "🎬 高天流云",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
     },
     {
-      "name": "🎬 动漫城",
-      "url": "https://www.yingm.cc/dm/dm.json"
+      "name": "🎬 真心",
+      "url": "https://www.252035.xyz/z/FongMi.json"
     },
     {
       "name": "🎬 tvyuan全量版",
       "url": "https://tv.cc0cd.cc.cd"
     },
     {
+      "name": "🎬 欧歌",
+      "url": "https://xn--anna-wn6lw489o.v.nxog.top/m/"
+    },
+    {
       "name": "🎬 分享",
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/maoystv/6/main/000.json"
+    },
+    {
+      "name": "🎬 动漫城",
+      "url": "https://www.yingm.cc/dm/dm.json"
+    },
+    {
+      "name": "🎬 哈基米",
+      "url": "https://17264.kstore.space/哈基米.png"
     },
     {
       "name": "🎬 挺好分享",
