@@ -1,8 +1,8 @@
 {
   "name": "📺  - 全能影视直播仓库",
   "description": "多仓配置（点播为主，直播请直接添加 m3u 直播源），自动测试筛选，每6小时更新",
-  "version": "2027-01-01",
-  "update_time": "2027-01-01 19:34:59",
+  "version": "2027-01-02",
+  "update_time": "2027-01-02 05:19:40",
   "urls": [
     {
       "name": "🏬 小盒子多仓",
@@ -21,8 +21,16 @@
       "url": "https://raw.liucn.cc/box/m.json"
     },
     {
+      "name": "🎬 HG接口",
+      "url": "https://api.hgyx.vip/hgyx.json"
+    },
+    {
       "name": "🎬 CandyMuj(无福利)",
       "url": "https://tv.520993.xyz/candymuj1.json"
+    },
+    {
+      "name": "🎬 肥猫",
+      "url": "http://肥猫.net"
     },
     {
       "name": "🎬 CandyMuj",
@@ -41,28 +49,8 @@
       "url": "https://17264.kstore.space/哈基米.png"
     },
     {
-      "name": "🎬 高天流云",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
-    },
-    {
-      "name": "🎬 肥猫",
-      "url": "http://肥猫.net"
-    },
-    {
-      "name": "🎬 饭太硬",
-      "url": "http://www.饭太硬.net/tv"
-    },
-    {
       "name": "🎬 苹果CMS",
       "url": "https://pastebin.com/raw/gtbKvnE1"
-    },
-    {
-      "name": "🎬 动漫城",
-      "url": "https://www.yingm.cc/dm/dm.json"
-    },
-    {
-      "name": "🎬 分享",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/maoystv/6/main/000.json"
     },
     {
       "name": "🎬 王小二(新)",
@@ -71,6 +59,22 @@
     {
       "name": "🎬 tvyuan全量版",
       "url": "https://tv.cc0cd.cc.cd"
+    },
+    {
+      "name": "🎬 高天流云",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    },
+    {
+      "name": "🎬 分享",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/maoystv/6/main/000.json"
+    },
+    {
+      "name": "🎬 饭太硬",
+      "url": "http://www.饭太硬.net/tv"
+    },
+    {
+      "name": "🎬 动漫城",
+      "url": "https://www.yingm.cc/dm/dm.json"
     },
     {
       "name": "🎬 挺好分享",
